@@ -4,7 +4,7 @@
     <meta>
       <module>github.com/pablo-botella/quevu-examples</module>
       <license>MIT</license>
-      <description>Demonstration application that wires every quevu module together: four pieces of different natures, four kinds of log destination, a window, a headless mode and a served endpoint. Use when working with github.com/pablo-botella/quevu-examples or looking for a worked example of quevu.</description>
+      <description>Demonstration application that wires quevu, quevu-sql and quevu-wire together: four pieces of different natures, four kinds of log destination, a window, a headless mode and a served endpoint. Use when working with github.com/pablo-botella/quevu-examples or looking for a worked example of quevu.</description>
     </meta>
   </project>
 </mkskill>

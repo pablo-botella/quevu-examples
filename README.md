@@ -1,7 +1,10 @@
 # quevu-examples
 
-A small application that shows every part of
-[quevu](https://github.com/pablo-botella/quevu) at work: four pieces of
+A demo application, and `quevuctl`, a window to operate a program that runs without one.
+
+A small application that shows
+[quevu](https://github.com/pablo-botella/quevu) at work, together with
+`quevu-sql` and `quevu-wire`; the other modules are not used here. It has four pieces of
 different natures behind one panel, each with a log of its own going to a
 different kind of destination.
 

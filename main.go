@@ -1,5 +1,5 @@
-// quevu-examples is a small application that shows every part of quevu at
-// work: four pieces of different natures behind one panel, each with a
+// quevu-examples is a small application that shows quevu at work, with
+// quevu-sql and quevu-wire: four pieces of different natures behind one panel, each with a
 // log of its own going to a different mix of writers.
 //
 //	quevu-examples                  the application with its own window
