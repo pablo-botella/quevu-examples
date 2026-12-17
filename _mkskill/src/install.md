@@ -16,8 +16,8 @@ go build .            # the demonstration application
 go build ./quevuctl   # quevuctl
 ```
 
-Its `go.mod` takes the quevu modules from the folders next to it, so
-clone those beside this one.
+Go brings the quevu modules it uses by itself: there is nothing else to
+clone.
 
 The window is the `quevu/qui` package, C that cgo builds into the
 executable: on Windows a C compiler (gcc from MinGW-w64) must be in the

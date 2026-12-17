@@ -16,6 +16,12 @@ github.com/pablo-botella/dbh v0.0.5 h1:AwJqjUJWd7/3Gnwn2nmN+ICXujvfdIaKgzQ6DgiYH
 github.com/pablo-botella/dbh v0.0.5/go.mod h1:ETkQo5OrnexOj3W8hSvi+J53GeGQYC7QmGkWtdLhngY=
 github.com/pablo-botella/linereader v0.5.2 h1:YeTkDUeooWZvEH/BuiEMZMhFc967S6CcfaIPh7jPurg=
 github.com/pablo-botella/linereader v0.5.2/go.mod h1:vcKYM3kS+NF6IdDdOP/kNmYUWecNHntNeAzz0kXXvss=
+github.com/pablo-botella/quevu v0.0.4 h1:b1Ml2abLFzBBAXo/TRtcw0SLSrd3j3HrVZtj3Vpp+4g=
+github.com/pablo-botella/quevu v0.0.4/go.mod h1:NrPCGKBG4zB3BPV5AUXjzAUmcXITLs8fHWu+oHRaLQI=
+github.com/pablo-botella/quevu-sql v0.0.4 h1:kqRj9YHuOxZczWWJ6lxHoP9mGRUO9CJ0ZerjjR3dQ0U=
+github.com/pablo-botella/quevu-sql v0.0.4/go.mod h1:dMGSMbisP+tcSfIp0vJ0VIplhokXuL6j1RzJn+yXT1s=
+github.com/pablo-botella/quevu-wire v0.0.4 h1:4l06Rio/OMGyeN1oaCjwbKT2x9MpOCTXML4hSyUJuSM=
+github.com/pablo-botella/quevu-wire v0.0.4/go.mod h1:GhVdjOhLLF7tlXBeVNYABoWVR0PcU2sH7MPoXRI88fY=
 github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec h1:W09IVJc94icq4NjY3clb7Lk8O1qJ8BdBEF8z0ibU0rE=
 github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec/go.mod h1:qqbHyh8v60DhA7CoWK5oRCqLrMHRGoxYCSS9EjAz6Eo=
 golang.org/x/mod v0.42.0 h1:ICeL3t2L30ljSPHHxDnR4fqVcBt/zR2zJAb9juavmQg=

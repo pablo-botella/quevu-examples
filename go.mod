@@ -3,8 +3,8 @@ module github.com/pablo-botella/quevu-examples
 go 1.26.0
 
 require (
-	github.com/pablo-botella/quevu v0.0.1
-	github.com/pablo-botella/quevu-wire v0.0.0
+	github.com/pablo-botella/quevu v0.0.4
+	github.com/pablo-botella/quevu-wire v0.0.4
 )
 
 require github.com/pablo-botella/dbh v0.0.5 // indirect
@@ -16,7 +16,7 @@ require (
 	github.com/mattn/go-isatty v0.0.24 // indirect
 	github.com/ncruces/go-strftime v1.1.0 // indirect
 	github.com/pablo-botella/linereader v0.5.2 // indirect
-	github.com/pablo-botella/quevu-sql v0.0.0
+	github.com/pablo-botella/quevu-sql v0.0.4
 	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
 	golang.org/x/sys v0.49.0 // indirect
 	modernc.org/libc v1.80.1 // indirect
@@ -24,10 +24,3 @@ require (
 	modernc.org/memory v1.12.1 // indirect
 	modernc.org/sqlite v1.62.0 // indirect
 )
-
-replace (
-	github.com/pablo-botella/quevu => ../quevu
-	github.com/pablo-botella/quevu-wire => ../quevu-wire
-)
-
-replace github.com/pablo-botella/quevu-sql => ../quevu-sql
