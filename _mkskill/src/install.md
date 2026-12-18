@@ -19,6 +19,8 @@ go build ./quevuctl   # quevuctl
 Go brings the quevu modules it uses by itself: there is nothing else to
 clone.
 
-The window is the `quevu/qui` package, C that cgo builds into the
-executable: on Windows a C compiler (gcc from MinGW-w64) must be in the
-`PATH`. There is no library to ship: each executable runs alone.
+The window is the `quevu/qui` package and the logs go to SQLite through
+`quevu-sql/sqlitec`: both are C that cgo builds into the executable, so
+building needs cgo and a C compiler on every system. On Windows that is
+gcc from MinGW-w64, in the `PATH`. There is no library to ship: each
+executable runs alone.

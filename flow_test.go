@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	qsqlite "github.com/pablo-botella/quevu-sql/sqlite"
+	qsqlite "github.com/pablo-botella/quevu-sql/sqlitec"
 	"github.com/pablo-botella/quevu/qkernel"
 	"github.com/pablo-botella/quevu/qpanel"
 	"github.com/pablo-botella/quevu/qtxt"

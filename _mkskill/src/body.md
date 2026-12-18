@@ -67,9 +67,11 @@ itself is the same in both cases; only its list of writers changes.
 
 ## Rules and gotchas
 
-- **The window is built into the executable** (`quevu/qui`, C compiled by
-  cgo): building needs a C compiler. Built without cgo the demo says so
-  and runs headless.
+- **The window and SQLite are built into the executable** (`quevu/qui`
+  and `quevu-sql/sqlitec`, C compiled by cgo): building needs a C
+  compiler, and without cgo the demo does not build. Where there is no
+  window, as on Linux with the `quevu_nogui` tag, it says so and runs
+  headless.
 - **The `web` unit listens on a free local port** chosen at start, shown
   in its console and opened by the *Open the web status page* menu entry.
 - **Nothing here is a real mail or payment**: the pieces sleep and print.
