@@ -3,7 +3,7 @@ module github.com/pablo-botella/quevu-examples
 go 1.26.0
 
 require (
-	github.com/pablo-botella/quevu v0.0.6
+	github.com/pablo-botella/quevu v0.0.7
 	github.com/pablo-botella/quevu-wire v0.0.4
 )
 

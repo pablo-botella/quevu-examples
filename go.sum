@@ -6,8 +6,8 @@ github.com/pablo-botella/dbh v0.0.5 h1:AwJqjUJWd7/3Gnwn2nmN+ICXujvfdIaKgzQ6DgiYH
 github.com/pablo-botella/dbh v0.0.5/go.mod h1:ETkQo5OrnexOj3W8hSvi+J53GeGQYC7QmGkWtdLhngY=
 github.com/pablo-botella/linereader v0.5.2 h1:YeTkDUeooWZvEH/BuiEMZMhFc967S6CcfaIPh7jPurg=
 github.com/pablo-botella/linereader v0.5.2/go.mod h1:vcKYM3kS+NF6IdDdOP/kNmYUWecNHntNeAzz0kXXvss=
-github.com/pablo-botella/quevu v0.0.6 h1:B+h6tMkdxObdzlDtjtr5JDEOyC868YezSp/WNZD9XEI=
-github.com/pablo-botella/quevu v0.0.6/go.mod h1:NrPCGKBG4zB3BPV5AUXjzAUmcXITLs8fHWu+oHRaLQI=
+github.com/pablo-botella/quevu v0.0.7 h1:MgaO3yqSCLLox/2xvtoliCc1rMDx004CZxx/GwNUw3I=
+github.com/pablo-botella/quevu v0.0.7/go.mod h1:NrPCGKBG4zB3BPV5AUXjzAUmcXITLs8fHWu+oHRaLQI=
 github.com/pablo-botella/quevu-sql v0.0.5 h1:DmhyzrLWrK9Kf/Jbk1f+HUtUnAfHPYWcJViegsljGnk=
 github.com/pablo-botella/quevu-sql v0.0.5/go.mod h1:dMGSMbisP+tcSfIp0vJ0VIplhokXuL6j1RzJn+yXT1s=
 github.com/pablo-botella/quevu-wire v0.0.4 h1:4l06Rio/OMGyeN1oaCjwbKT2x9MpOCTXML4hSyUJuSM=
